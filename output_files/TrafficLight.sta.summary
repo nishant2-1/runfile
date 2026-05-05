@@ -1,0 +1,101 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'Clk_50MHz'
+Slack : -4.100
+TNS   : -47.346
+
+Type  : Slow 1200mV 85C Model Setup 'ClockDivider:cd|CLK_1Hz'
+Slack : -0.625
+TNS   : -2.072
+
+Type  : Slow 1200mV 85C Model Hold 'ClockDivider:cd|CLK_1Hz'
+Slack : 0.341
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'Clk_50MHz'
+Slack : 0.638
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'ClockDivider:cd|CLK_1Hz'
+Slack : -1.757
+TNS   : -7.028
+
+Type  : Slow 1200mV 85C Model Removal 'ClockDivider:cd|CLK_1Hz'
+Slack : 1.617
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'Clk_50MHz'
+Slack : -3.000
+TNS   : -39.478
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'ClockDivider:cd|CLK_1Hz'
+Slack : -1.403
+TNS   : -8.418
+
+Type  : Slow 1200mV 0C Model Setup 'Clk_50MHz'
+Slack : -3.723
+TNS   : -40.707
+
+Type  : Slow 1200mV 0C Model Setup 'ClockDivider:cd|CLK_1Hz'
+Slack : -0.484
+TNS   : -1.443
+
+Type  : Slow 1200mV 0C Model Hold 'ClockDivider:cd|CLK_1Hz'
+Slack : 0.306
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'Clk_50MHz'
+Slack : 0.590
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'ClockDivider:cd|CLK_1Hz'
+Slack : -1.526
+TNS   : -6.104
+
+Type  : Slow 1200mV 0C Model Removal 'ClockDivider:cd|CLK_1Hz'
+Slack : 1.471
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'Clk_50MHz'
+Slack : -3.000
+TNS   : -39.478
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'ClockDivider:cd|CLK_1Hz'
+Slack : -1.403
+TNS   : -8.418
+
+Type  : Fast 1200mV 0C Model Setup 'Clk_50MHz'
+Slack : -1.273
+TNS   : -5.982
+
+Type  : Fast 1200mV 0C Model Setup 'ClockDivider:cd|CLK_1Hz'
+Slack : 0.320
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'ClockDivider:cd|CLK_1Hz'
+Slack : 0.147
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'Clk_50MHz'
+Slack : 0.248
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'ClockDivider:cd|CLK_1Hz'
+Slack : -0.173
+TNS   : -0.692
+
+Type  : Fast 1200mV 0C Model Removal 'ClockDivider:cd|CLK_1Hz'
+Slack : 0.690
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'Clk_50MHz'
+Slack : -3.000
+TNS   : -29.716
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'ClockDivider:cd|CLK_1Hz'
+Slack : -1.000
+TNS   : -6.000
+
+------------------------------------------------------------

@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Tue May  5 22:29:20 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : TrafficLight
+Top-level Entity Name : MainCode
+Family : MAX 10
+Total logic elements : 81
+    Total combinational functions : 81
+    Dedicated logic registers : 32
+Total registers : 32
+Total pins : 19
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+UFM blocks : 0
+ADC blocks : 0

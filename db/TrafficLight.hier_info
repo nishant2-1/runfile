@@ -1,0 +1,163 @@
+|MainCode
+Clk_50MHz => Clk_50MHz.IN1
+rst_n => rst_n.IN2
+HexH[0] << SevenSegDisplay:ssd.SevenSegH
+HexH[1] << SevenSegDisplay:ssd.SevenSegH
+HexH[2] << SevenSegDisplay:ssd.SevenSegH
+HexH[3] << SevenSegDisplay:ssd.SevenSegH
+HexH[4] << SevenSegDisplay:ssd.SevenSegH
+HexH[5] << SevenSegDisplay:ssd.SevenSegH
+HexH[6] << SevenSegDisplay:ssd.SevenSegH
+HexL[0] << SevenSegDisplay:ssd.SevenSegL
+HexL[1] << SevenSegDisplay:ssd.SevenSegL
+HexL[2] << SevenSegDisplay:ssd.SevenSegL
+HexL[3] << SevenSegDisplay:ssd.SevenSegL
+HexL[4] << SevenSegDisplay:ssd.SevenSegL
+HexL[5] << SevenSegDisplay:ssd.SevenSegL
+HexL[6] << SevenSegDisplay:ssd.SevenSegL
+Green << Decoder:d.Green
+Red << Decoder:d.Red
+Amber << Decoder:d.Amber
+
+
+|MainCode|ClockDivider:cd
+CLK_50MHz => CLK_1Hz~reg0.CLK
+CLK_50MHz => counter[0].CLK
+CLK_50MHz => counter[1].CLK
+CLK_50MHz => counter[2].CLK
+CLK_50MHz => counter[3].CLK
+CLK_50MHz => counter[4].CLK
+CLK_50MHz => counter[5].CLK
+CLK_50MHz => counter[6].CLK
+CLK_50MHz => counter[7].CLK
+CLK_50MHz => counter[8].CLK
+CLK_50MHz => counter[9].CLK
+CLK_50MHz => counter[10].CLK
+CLK_50MHz => counter[11].CLK
+CLK_50MHz => counter[12].CLK
+CLK_50MHz => counter[13].CLK
+CLK_50MHz => counter[14].CLK
+CLK_50MHz => counter[15].CLK
+CLK_50MHz => counter[16].CLK
+CLK_50MHz => counter[17].CLK
+CLK_50MHz => counter[18].CLK
+CLK_50MHz => counter[19].CLK
+CLK_50MHz => counter[20].CLK
+CLK_50MHz => counter[21].CLK
+CLK_50MHz => counter[22].CLK
+CLK_50MHz => counter[23].CLK
+CLK_50MHz => counter[24].CLK
+rst_n => CLK_1Hz~reg0.ACLR
+rst_n => counter[0].ACLR
+rst_n => counter[1].ACLR
+rst_n => counter[2].ACLR
+rst_n => counter[3].ACLR
+rst_n => counter[4].ACLR
+rst_n => counter[5].ACLR
+rst_n => counter[6].ACLR
+rst_n => counter[7].ACLR
+rst_n => counter[8].ACLR
+rst_n => counter[9].ACLR
+rst_n => counter[10].ACLR
+rst_n => counter[11].ACLR
+rst_n => counter[12].ACLR
+rst_n => counter[13].ACLR
+rst_n => counter[14].ACLR
+rst_n => counter[15].ACLR
+rst_n => counter[16].ACLR
+rst_n => counter[17].ACLR
+rst_n => counter[18].ACLR
+rst_n => counter[19].ACLR
+rst_n => counter[20].ACLR
+rst_n => counter[21].ACLR
+rst_n => counter[22].ACLR
+rst_n => counter[23].ACLR
+rst_n => counter[24].ACLR
+CLK_1Hz <= CLK_1Hz~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|MainCode|CoreLogic:cl
+CLK => CLK.IN1
+rst_n => counter_rst.IN1
+rst_n => ControlSignal.OUTPUTSELECT
+rst_n => ControlSignal.OUTPUTSELECT
+rst_n => ControlSignal.OUTPUTSELECT
+rst_n => ControlSignal.OUTPUTSELECT
+rst_n => ControlSignal.OUTPUTSELECT
+rst_n => ControlSignal.OUTPUTSELECT
+rst_n => state[0].ACLR
+rst_n => state[1].ACLR
+ControlSignal[0] <= ControlSignal.DB_MAX_OUTPUT_PORT_TYPE
+ControlSignal[1] <= ControlSignal.DB_MAX_OUTPUT_PORT_TYPE
+ControlSignal[2] <= ControlSignal.DB_MAX_OUTPUT_PORT_TYPE
+ControlSignal[3] <= ControlSignal.DB_MAX_OUTPUT_PORT_TYPE
+ControlSignal[4] <= ControlSignal.DB_MAX_OUTPUT_PORT_TYPE
+ControlSignal[5] <= ControlSignal.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|MainCode|CoreLogic:cl|CounterUnit:cu
+CLK => Count[0]~reg0.CLK
+CLK => Count[1]~reg0.CLK
+CLK => Count[2]~reg0.CLK
+CLK => Count[3]~reg0.CLK
+Setting[0] => LessThan0.IN4
+Setting[1] => LessThan0.IN3
+Setting[2] => LessThan0.IN2
+Setting[3] => LessThan0.IN1
+rst_n => Count[0]~reg0.ACLR
+rst_n => Count[1]~reg0.ACLR
+rst_n => Count[2]~reg0.ACLR
+rst_n => Count[3]~reg0.ACLR
+Count[0] <= Count[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Count[1] <= Count[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Count[2] <= Count[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Count[3] <= Count[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|MainCode|Decoder:d
+ControlSignal[0] => Add0.IN5
+ControlSignal[1] => Add0.IN4
+ControlSignal[2] => Add0.IN3
+ControlSignal[3] => Add0.IN2
+ControlSignal[4] => Equal0.IN1
+ControlSignal[4] => Equal1.IN1
+ControlSignal[4] => Equal2.IN0
+ControlSignal[4] => Equal3.IN1
+ControlSignal[5] => Equal0.IN0
+ControlSignal[5] => Equal1.IN0
+ControlSignal[5] => Equal2.IN1
+ControlSignal[5] => Equal3.IN0
+Count[0] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+Count[1] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+Count[2] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+Count[3] <= Add0.DB_MAX_OUTPUT_PORT_TYPE
+Green <= Equal1.DB_MAX_OUTPUT_PORT_TYPE
+Red <= Equal0.DB_MAX_OUTPUT_PORT_TYPE
+Amber <= max_val.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|MainCode|SevenSegDisplay:ssd
+Count[0] => units[0].DATAA
+Count[0] => Equal0.IN3
+Count[1] => units[1].DATAA
+Count[1] => Equal0.IN1
+Count[2] => units[2].DATAA
+Count[2] => Equal0.IN2
+Count[3] => units[3].DATAA
+Count[3] => Equal0.IN0
+SevenSegH[0] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+SevenSegH[1] <= <GND>
+SevenSegH[2] <= <GND>
+SevenSegH[3] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+SevenSegH[4] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+SevenSegH[5] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+SevenSegH[6] <= <VCC>
+SevenSegL[0] <= WideOr13.DB_MAX_OUTPUT_PORT_TYPE
+SevenSegL[1] <= WideOr12.DB_MAX_OUTPUT_PORT_TYPE
+SevenSegL[2] <= WideOr11.DB_MAX_OUTPUT_PORT_TYPE
+SevenSegL[3] <= WideOr10.DB_MAX_OUTPUT_PORT_TYPE
+SevenSegL[4] <= WideOr9.DB_MAX_OUTPUT_PORT_TYPE
+SevenSegL[5] <= WideOr8.DB_MAX_OUTPUT_PORT_TYPE
+SevenSegL[6] <= WideOr7.DB_MAX_OUTPUT_PORT_TYPE
+
+
